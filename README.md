@@ -41,9 +41,9 @@ This repo holds example models and videos. It does not contain the product's sou
 ## What you can do with it
 
 - Start from one image, or type what you want.
-- Add side or back pictures so the hidden side is built from them.
-- Add a skeleton to a character for Unity, Unreal or Blender.
+- Choose from nine 3D AI models. Seven of them also work from text.
+- See the credit cost before you generate.
 - Download GLB with textures for games, web and Blender.
-- Download STL for 3D printing, with holes closed, thin walls thickened and a flat base added.
+- Download STL to open in your slicer.
 
 Questions: support@astra3d.ai
