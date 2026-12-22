@@ -46,4 +46,10 @@ This repo holds example models and videos. It does not contain the product's sou
 - Download GLB with textures for games, web and Blender.
 - Download STL to open in your slicer.
 
+### Being added now
+
+- **Multi-view:** add side or back pictures so the hidden side is built from them.
+- **Auto-rig:** add a skeleton and skin weights to a character for Unity, Unreal or Blender.
+- **STL repair for 3D printing:** close holes, thicken thin walls and add a flat base.
+
 Questions: support@astra3d.ai
