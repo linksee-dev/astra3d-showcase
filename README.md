@@ -1,0 +1,49 @@
+# Astra 3D Showcase
+
+[Astra 3D](https://astra3d.ai/?ref=github&utm_source=github&utm_medium=referral&utm_campaign=showcase&utm_content=readme_intro) turns a picture or a short description into a 3D model you can preview in the browser and download as GLB or STL.
+
+This repo holds example models and videos. It does not contain the product's source code.
+
+## Videos
+
+[![3D print your own Christmas ornaments](media/xmas-cover.jpg)](https://youtu.be/1Ea0MgJhLuA)
+
+**Christmas ornaments and an advent calendar**, from a picture or a sentence. [Watch on YouTube](https://youtu.be/1Ea0MgJhLuA)
+
+[![How to turn an image into a 3D model with AI](media/tutorial-cover.jpg)](https://youtu.be/2ezvbCUvcvY)
+
+**How to turn an image into a 3D model**, from upload to download. [Watch on YouTube](https://youtu.be/2ezvbCUvcvY)
+
+## Game characters and props
+
+| ![Gatekeeper](media/game-gatekeeper.webp) | ![Bell ringer](media/game-bell-ringer.webp) | ![Beekeeper knight](media/game-beekeeper-knight.webp) |
+|---|---|---|
+| **Gatekeeper**<br>Bear-fur cloak and a tall wooden shield | **Bell ringer**<br>A knight swinging a cathedral bell on a chain | **Beekeeper knight**<br>Wicker mask and an iron lantern |
+
+| ![Armoured ram](media/game-armoured-ram.webp) | ![Gatehouse](media/game-gatehouse.webp) |
+|---|---|
+| **Armoured ram**<br>Saddle, bedroll and packs | **Gatehouse**<br>Stone towers with a portcullis |
+
+[Make a game character](https://astra3d.ai/?ref=github&utm_source=github&utm_medium=referral&utm_campaign=showcase&utm_content=readme_game)
+
+## Christmas models
+
+| ![Reindeer](media/xmas-reindeer.webp) | ![Name bauble](media/xmas-name-bauble.webp) | ![Nutcracker](media/xmas-nutcracker.webp) |
+|---|---|---|
+| **Reindeer**<br>A tree ornament with a red scarf | **Name bauble**<br>A bauble with a name plate | **Nutcracker**<br>A wooden soldier on a stand |
+
+| ![Advent house](media/xmas-advent-house.webp) | ![Candle house](media/xmas-candle-house.webp) |
+|---|---|
+| **Advent house**<br>A snowy house for an advent calendar | **Candle house**<br>A stone cottage with a pinecone on the roof |
+
+[Make an ornament](https://astra3d.ai/?ref=github&utm_source=github&utm_medium=referral&utm_campaign=showcase&utm_content=readme_xmas)
+
+## What you can do with it
+
+- Start from one image, or type what you want.
+- Add side or back pictures so the hidden side is built from them.
+- Add a skeleton to a character for Unity, Unreal or Blender.
+- Download GLB with textures for games, web and Blender.
+- Download STL for 3D printing, with holes closed, thin walls thickened and a flat base added.
+
+Questions: support@astra3d.ai
