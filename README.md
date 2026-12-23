@@ -41,15 +41,15 @@ This repo holds example models and videos. It does not contain the product's sou
 ## What you can do with it
 
 - Start from one image, or type what you want.
+- Add photos of the left, back and right so the hidden sides come from your pictures. No extra credits; works on selected models.
 - Choose from nine 3D AI models. Seven of them also work from text.
 - See the credit cost before you generate.
 - Download GLB with textures for games, web and Blender.
 - Download STL to open in your slicer.
+- [Check and repair an STL](https://astra3d.ai/stl-repair?ref=github&utm_source=github&utm_medium=referral&utm_campaign=showcase&utm_content=readme_stl_repair) in your browser: see holes and flipped faces, fill holes, thicken thin walls or add a flat base. Nothing gets uploaded, no account needed, and it tells you when a file still has problems.
 
 ### Being added now
 
-- **Multi-view:** add side or back pictures so the hidden side is built from them.
 - **Auto-rig:** add a skeleton and skin weights to a character for Unity, Unreal or Blender.
-- **STL repair for 3D printing:** close holes, thicken thin walls and add a flat base.
 
 Questions: support@astra3d.ai
