@@ -46,10 +46,7 @@ This repo holds example models and videos. It does not contain the product's sou
 - See the credit cost before you generate.
 - Download GLB with textures for games, web and Blender.
 - Download STL to open in your slicer.
+- Auto-rig a two-legged character for 20 credits: a skeleton, skin weights and walk and run animations, saved as GLB or FBX for Blender, Unity or Unreal.
 - [Check and repair an STL](https://astra3d.ai/stl-repair?ref=github&utm_source=github&utm_medium=referral&utm_campaign=showcase&utm_content=readme_stl_repair) in your browser: see holes and flipped faces, fill holes, thicken thin walls or add a flat base. Nothing gets uploaded, no account needed, and it tells you when a file still has problems.
-
-### Being added now
-
-- **Auto-rig:** add a skeleton and skin weights to a character for Unity, Unreal or Blender.
 
 Questions: support@astra3d.ai
