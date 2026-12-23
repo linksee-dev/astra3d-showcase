@@ -14,6 +14,10 @@ This repo holds example models and videos. It does not contain the product's sou
 
 **How to turn an image into a 3D model**, from upload to download. [Watch on YouTube](https://youtu.be/2ezvbCUvcvY)
 
+[![Turn pictures and words into 3D game characters and props](media/game-cover.jpg)](https://youtu.be/UFuxoiqmIAU)
+
+**Game characters and props**, from concept art or a line of text. [Watch on YouTube](https://youtu.be/UFuxoiqmIAU)
+
 ## Game characters and props
 
 | ![Gatekeeper](media/game-gatekeeper.webp) | ![Bell ringer](media/game-bell-ringer.webp) | ![Beekeeper knight](media/game-beekeeper-knight.webp) |
